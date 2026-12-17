@@ -6,6 +6,7 @@ Mods and development tools for Aviassembly. Current downloads live on `main`, or
 
 | Download | What it contains | Status |
 | --- | --- | --- |
+| [Mouse Aim DLL](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/MouseAim/MouseAim.dll) · [ZIP with source](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/MouseAim/releases/1.2.0/MouseAim-1.2.0.zip) | Cursor steering for planes and helicopters, free look and optional taxi pause | v1.2.0 |
 | [Flap Mod ZIP](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/Flaps/releases/1.0.0/Flap-Mod-1.0.0.zip) | 13 flap-capable wings, Big Wing spoilers, saved purchases and controller input | 1.0.0 |
 | [Editor Tools DLL](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/EditorTools/Aviassembly.EditorTools.dll) | Camera focus, precision editing, multi-selection, part hiding and propeller clearance | v0.7.15 |
 | [Atmosphere DLL](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/Atmosphere/Aviassembly.Atmosphere.dll) | Dynamic weather, flight instruments, terrain checked approaches, climb and turn guidance, and optional landing scores | v0.26.1 |
@@ -32,6 +33,7 @@ For the viewer, extract the ZIP and open `aviassembly-wing-preview.html` in Chro
 
 | Folder | Contents |
 | --- | --- |
+| [Mouse Aim](MouseAim/) | [Setup and controls](MouseAim/README.md), plugin, source and checksums |
 | [Flaps](Flaps/) | Current combined plugin, wing viewer, source, geometry tests and model tools |
 | [EditorTools](EditorTools/) | Editor plugin, matching source and tests, plus the [Editor Tools changelog](EditorTools/CHANGELOG.md) |
 | [Atmosphere](Atmosphere/) | Weather and HUD plugin download and checksum |

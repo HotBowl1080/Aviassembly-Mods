@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>MouseAim</AssemblyName>
+    <Version>1.2.0</Version>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <AviassemblyDir Condition="'$(AviassemblyDir)' == '' And Exists('C:/Program Files (x86)/Steam/steamapps/common/Aviassembly/Aviassembly.exe')">C:/Program Files (x86)/Steam/steamapps/common/Aviassembly</AviassemblyDir>
+    <AviassemblyDir Condition="'$(AviassemblyDir)' == ''">E:/SteamLibrary/steamapps/common/Aviassembly</AviassemblyDir>
+    <Managed>$(AviassemblyDir)/Aviassembly_Data/Managed</Managed>
+    <Core>$(AviassemblyDir)/BepInEx/core</Core>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(Core)/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(Core)/0Harmony.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(Managed)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(Managed)/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(Managed)/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(Managed)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(Managed)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(Managed)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(Managed)/Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="Unity.InputSystem" HintPath="$(Managed)/Unity.InputSystem.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CheckGame" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(Core)/BepInEx.dll') Or !Exists('$(Managed)/Assembly-CSharp.dll')"
+           Text="Build with -p:AviassemblyDir pointing to the Aviassembly folder with BepInEx 5." />
+  </Target>
+</Project>
