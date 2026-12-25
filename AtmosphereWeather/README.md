@@ -1,5 +1,7 @@
 # Aviassembly Atmosphere Weather Edition 1.0.16
 
+[Read C# recovered from the published DLL](Code/) · [Plugin entry point](Code/Plugin.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 [Download Aviassembly.AtmosphereWeather.dll](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/AtmosphereWeather/Aviassembly.AtmosphereWeather.dll) · [SHA256](SHA256.txt)
 
 Weather Edition adds dynamic weather, wind and gusts, wet runway grip, a day and night cycle, and a precise altitude readout tied to the stock tape. Airport lighting includes runway edge and threshold lights and PAPI, and windsocks follow the local wind. Marginal VFR is the lowest visibility preset, with visibility set to 1.4 to 1.7 statute miles and terrain fading fully by about 2.5 to 3 km at standard weather intensity.

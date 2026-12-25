@@ -1,5 +1,7 @@
 # Mouse Aim 1.2.0 for Aviassembly
 
+[Read the source](Source/) · [Plugin entry point](Source/MouseAimPlugin.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 [Download MouseAim.dll](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/MouseAim/MouseAim.dll) | [Download v1.2.0 ZIP with source](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/MouseAim/releases/1.2.0/MouseAim-1.2.0.zip) | [SHA256](SHA256.txt)
 
 Mouse Aim steers planes and helicopters toward your cursor using pitch, roll and yaw. You control the throttle and can override each axis with your usual keys.

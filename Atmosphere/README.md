@@ -1,5 +1,7 @@
 # Aviassembly Atmosphere 0.26.1
 
+[Read C# recovered from the published DLL](Code/) · [Plugin entry point](Code/Plugin.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 [Download Aviassembly.Atmosphere.dll](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/Atmosphere/Aviassembly.Atmosphere.dll) · [SHA256](SHA256.txt)
 
 With the game closed, copy the DLL to `BepInEx/plugins/Aviassembly.Atmosphere/`. Press **O** for weather and HUD customization, or **F7** for gauges. A map pin or tracked objective activates GPS. On final approach, two white and two red slope lights indicate the nominal 3° path.

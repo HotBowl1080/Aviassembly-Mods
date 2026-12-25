@@ -1,5 +1,7 @@
 # Flap Mod 1.0.0 for Aviassembly
 
+[Read the source](src/) · [Plugin entry point](src/AviassemblyFlaps.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 [Download Flap-Mod-1.0.0.zip](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/Flaps/releases/1.0.0/Flap-Mod-1.0.0.zip) · [Optional offline wing viewer](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/Flaps/aviassembly-wing-preview.zip)
 
 ## Install or update

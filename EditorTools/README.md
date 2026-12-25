@@ -1,5 +1,7 @@
 # Aviassembly Editor Tools 0.7.15
 
+[Read the source](src/) · [Plugin entry point](src/Plugin.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 ## Download and install
 
 [Download Aviassembly.EditorTools.dll](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/EditorTools/Aviassembly.EditorTools.dll). With Aviassembly closed and BepInEx 5 installed, place the DLL in `Aviassembly/BepInEx/plugins/Aviassembly.EditorTools/`. Back up the previous version and keep one installed copy of the plugin.

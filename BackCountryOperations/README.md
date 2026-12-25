@@ -1,5 +1,7 @@
 # BackCountry Operations 0.30.0
 
+[Read C# recovered from the published DLL](Code/) · [Plugin entry point](Code/BackCountryOperationsPlugin.cs) · [What this mod accesses](../REVIEW.md) · [Check your download](../SHA256SUMS.txt)
+
 [Download BackCountryOperations.dll](https://github.com/HotBowl1080/Aviassembly-Mods/raw/refs/heads/main/BackCountryOperations/BackCountryOperations.dll) · [SHA256](SHA256.txt)
 
 The Hospital and The Wind Turbines use the same **Runway Patch Kit**, available in **Load Cargo** at Base after the earthquake. Each repair takes one kit and each kit uses 10 cargo spaces. At The Wind Turbines, park at the gravel SERVICE stand. At the Hospital, restore power with the two Small Batteries, then park with a patch kit aboard.
